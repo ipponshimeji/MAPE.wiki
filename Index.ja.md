@@ -6,4 +6,5 @@
 <!-- [コマンドライン](CommandLine.ja) -->
 <!-- [設定ファイル](Settings.ja) -->
 <!-- [その他](Misc.ja) ログレベルなど -->
+* [注意事項](Remarks.ja)
 <!-- [FAQ](FAQ.ja) -->
