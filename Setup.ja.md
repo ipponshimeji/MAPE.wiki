@@ -25,7 +25,7 @@
 以下のコマンドを実行します。
 
 ```
-.\mape.exe /EnableSystemSettingSwitch:false
+.\mape.exe /EnableSystemSettingsSwitch:false
 ```
 
 このコマンドによって、ユーザーのプロキシ設定を変更することなく、
